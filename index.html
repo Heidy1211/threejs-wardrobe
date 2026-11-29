@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101416" />
+    <title>Wearmuse — Wardrobe</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Wearmuse home"><span class="brand-mark">W</span><span>WEARMUSE</span></a>
+        <div class="topbar-right"><span class="demo-tag">WARDROBE DEMO</span><div class="wallet"><span aria-hidden="true">◈</span><strong id="coin-count">0</strong><span>coins</span></div></div>
+      </header>
+
+      <section class="page-heading">
+        <div><p class="eyebrow">YOUR STYLE, YOUR WORLD</p><h1>Wardrobe</h1><p class="subheading">Build a look. Try it on. Make it yours.</p></div>
+        <button id="reset-demo" class="text-button" type="button">Reset demo</button>
+      </section>
+
+      <section class="wardrobe-layout" aria-label="Wardrobe">
+        <div class="preview-column">
+          <div class="preview-card">
+            <div class="preview-topline"><span class="live-dot"></span><span id="preview-status">3D FITTING ROOM</span><button id="reset-camera" class="icon-button" type="button" title="Reset camera" aria-label="Reset camera">⤾</button></div>
+            <div id="viewport" class="viewport" aria-label="Interactive 3D character preview"></div>
+            <div class="preview-caption"><span id="character-label">Muse / Base look</span><span>DRAG TO ROTATE · SCROLL TO ZOOM</span></div>
+          </div>
+          <details class="model-tools">
+            <summary>Use your own 3D models</summary>
+            <div class="tools-content">
+              <p>Load a character or garment from a URL (GLB/glTF or OBJ). URLs are saved in this browser; the model files must remain available at the same address.</p>
+              <label for="character-url">Character model URL</label>
+              <div class="url-row"><input id="character-url" type="url" placeholder="/models/character.glb" /><button id="load-character-url" class="small-button" type="button">Load</button></div>
+              <label for="garment-url">Model URL for selected outfit</label>
+              <div class="url-row"><input id="garment-url" type="url" placeholder="/models/outfit.glb" /><button id="load-garment-url" class="small-button" type="button">Preview</button><button id="save-garment-url" class="small-button secondary" type="button">Save to item</button></div>
+              <div class="file-row"><label class="file-button">Choose character file<input id="character-file" type="file" accept=".glb,.gltf,.obj,.mtl" /></label><label class="file-button">Choose garment file<input id="garment-file" type="file" accept=".glb,.gltf,.obj,.mtl" /></label><span>For OBJ, include the matching MTL and textures in the same folder.</span></div>
+              <p class="tool-note">Local file previews are temporary. For a saved outfit after refresh, use a stable model URL. Garments should be authored to fit the character at the same scale and origin.</p>
+            </div>
+          </details>
+        </div>
+
+        <aside class="wardrobe-panel">
+          <div class="panel-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Outfits</h2></div><span id="owned-count" class="owned-count">0 owned</span></div>
+          <div id="outfit-list" class="outfit-list" role="listbox" aria-label="Available outfits"></div>
+          <div id="item-details" class="item-details"></div>
+          <div class="action-row"><button id="preview-button" class="button button-secondary" type="button">Preview look</button><button id="main-action" class="button button-primary" type="button">Buy outfit</button></div>
+          <button id="unequip-button" class="unequip-button" type="button">Unequip current outfit</button>
+          <p class="demo-disclaimer">Demo currency only. Purchases are stored in this browser and do not involve real money.</p>
+        </aside>
+      </section>
+      <footer>WEARMUSE · STYLE IS A PLAYGROUND</footer>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

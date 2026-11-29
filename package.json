@@ -1,0 +1,17 @@
+{
+  "name": "threejs-wardrobe-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A plain JavaScript Three.js wardrobe demo with preview, equip, and in-game currency purchases.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.12"
+  }
+}
