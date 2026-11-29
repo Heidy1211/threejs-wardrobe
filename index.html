@@ -33,7 +33,7 @@
               <div class="url-row"><input id="character-url" type="url" placeholder="/models/character.glb" /><button id="load-character-url" class="small-button" type="button">Load</button></div>
               <label for="garment-url">Model URL for selected outfit</label>
               <div class="url-row"><input id="garment-url" type="url" placeholder="/models/outfit.glb" /><button id="load-garment-url" class="small-button" type="button">Preview</button><button id="save-garment-url" class="small-button secondary" type="button">Save to item</button></div>
-              <div class="file-row"><label class="file-button">Choose character file<input id="character-file" type="file" accept=".glb,.gltf,.obj,.mtl" /></label><label class="file-button">Choose garment file<input id="garment-file" type="file" accept=".glb,.gltf,.obj,.mtl" /></label><span>For OBJ, include the matching MTL and textures in the same folder.</span></div>
+              <div class="file-row"><label class="file-button">Choose character file<input id="character-file" type="file" multiple accept=".glb,.gltf,.obj,.mtl" /></label><label class="file-button">Choose garment file<input id="garment-file" type="file" multiple accept=".glb,.gltf,.obj,.mtl" /></label><span>For OBJ, include the matching MTL and textures in the same folder.</span></div>
               <p class="tool-note">Local file previews are temporary. For a saved outfit after refresh, use a stable model URL. Garments should be authored to fit the character at the same scale and origin.</p>
             </div>
           </details>
